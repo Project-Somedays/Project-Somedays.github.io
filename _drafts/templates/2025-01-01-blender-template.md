@@ -13,15 +13,13 @@ header:
 tags:
   - blender-biz
   - create-with-clint
-toc: true
-toc_sticky: true
-draft: true
+published: false
 ---
 
 {% include experiment-card.html %}
 
 ## The Result
-<!-- [![Watch the video](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://youtu.be/YOUR_VIDEO_ID) -->
+<!-- {% include video id="YOUR_VIDEO_ID" provider="youtube" %} -->
 
 ## What Clicked (How It Actually Works)
 

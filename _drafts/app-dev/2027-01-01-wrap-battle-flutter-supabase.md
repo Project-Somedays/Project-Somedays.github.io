@@ -15,8 +15,7 @@ tags:
   - supabase
   - database-design
   - vibe-coding
-toc: true
-draft: true
+published: false
 ---
 
 {% include experiment-card.html %}

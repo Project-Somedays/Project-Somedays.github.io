@@ -12,17 +12,16 @@ header:
 tags:
   - blender-biz
   - create-with-clint
-toc: true
-draft: true
+published: false
 ---
 
 {% include experiment-card.html %}
 
 ## The Result
-<!-- [![Watch the video](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://youtu.be/YOUR_VIDEO_ID) -->
+<!-- {% include video id="YOUR_VIDEO_ID" provider="youtube" %} -->
 
 ## What Clicked (How It Actually Works)
-<!-- Explain the system or mental model, not just which buttons you clicked. Drop node/modifier screenshots or short GIFs here. -->
+<!-- Explain the system or mental model, not just which buttons you clicked. Drop node/modifier screenshots or short looping MP4s here. -->
 
 ## Mistake Knowledge (What Broke & Why)
 <!-- Dead ends, exploded sims, weird topology, and the fix/workaround future-you will thank you for writing down. -->

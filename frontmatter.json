@@ -1,5 +1,16 @@
 {
   "$schema": "https://frontmatter.codes/frontmatter.schema.json",
+  "frontMatter.framework.id": "jekyll",
+  "frontMatter.content.publicFolder": "",
+  "frontMatter.preview.host": "http://localhost:4000",
+  "frontMatter.git.enabled": true,
+  "frontMatter.content.draftField": {
+    "name": "published",
+    "type": "boolean",
+    "invert": true
+  },
+  "frontMatter.templates.folder": ".frontmatter/templates",
+  "frontMatter.templates.prefix": "yyyy-MM-dd",
   "frontMatter.taxonomy.contentTypes": [
     {
       "name": "default",
@@ -12,8 +23,8 @@
           "type": "string"
         },
         {
-          "title": "Description",
-          "name": "description",
+          "title": "Excerpt (Card Summary)",
+          "name": "excerpt",
           "type": "string"
         },
         {
@@ -24,29 +35,14 @@
           "isPublishDate": true
         },
         {
-          "title": "Content preview",
-          "name": "preview",
-          "type": "image"
-        },
-        {
-          "title": "Is in draft",
-          "name": "draft",
+          "title": "Draft (published: false)",
+          "name": "published",
           "type": "draft"
         },
         {
           "title": "Tags",
           "name": "tags",
           "type": "tags"
-        },
-        {
-          "title": "Categories",
-          "name": "categories",
-          "type": "categories"
-        },
-        {
-          "title": "last_modified_at",
-          "name": "last_modified_at",
-          "type": "datetime"
         },
         {
           "title": "header",
@@ -56,7 +52,8 @@
             {
               "title": "teaser",
               "name": "teaser",
-              "type": "string"
+              "type": "image",
+              "isPreviewImage": true
             },
             {
               "title": "image",
@@ -64,11 +61,6 @@
               "type": "image"
             }
           ]
-        },
-        {
-          "title": "excerpt",
-          "name": "excerpt",
-          "type": "string"
         },
         {
           "title": "Technical Focus",
@@ -91,30 +83,111 @@
           "type": "string"
         },
         {
-          "title": "toc",
-          "name": "toc",
-          "type": "boolean"
+          "title": "last_modified_at",
+          "name": "last_modified_at",
+          "type": "datetime"
         },
         {
-          "title": "toc_sticky",
-          "name": "toc_sticky",
-          "type": "boolean"
+          "title": "toc",
+          "name": "toc",
+          "type": "boolean",
+          "default": true
         }
       ]
     }
   ],
-  "frontMatter.framework.id": "jekyll",
-  "frontMatter.content.publicFolder": "assets",
-  "frontMatter.preview.host": "http://localhost:4000",
   "frontMatter.content.pageFolders": [
     {
-      "title": "drafts",
-      "path": "[[workspace]]/_drafts"
+      "title": "Drafts",
+      "path": "[[workspace]]/_drafts",
+      "filePrefix": "yyyy-MM-dd"
     },
     {
-      "title": "posts",
-      "path": "[[workspace]]/_posts"
+      "title": "CWC Weeklies",
+      "path": "[[workspace]]/_posts/blender/create-with-clint-weeklies",
+      "filePrefix": "yyyy-MM-dd"
+    },
+    {
+      "title": "Blender Experiments",
+      "path": "[[workspace]]/_posts/blender/blender-experiments",
+      "filePrefix": "yyyy-MM-dd"
+    },
+    {
+      "title": "App Dev",
+      "path": "[[workspace]]/_posts/app-dev",
+      "filePrefix": "yyyy-MM-dd"
+    },
+    {
+      "title": "Creative Coding (WCCC)",
+      "path": "[[workspace]]/_posts/creative-coding/sableraph-weekly-creative-coding-challenges",
+      "filePrefix": "yyyy-MM-dd"
+    },
+    {
+      "title": "Tutorials",
+      "path": "[[workspace]]/_posts/creative-coding/creative-coding-tutorials",
+      "filePrefix": "yyyy-MM-dd"
+    },
+    {
+      "title": "All Posts",
+      "path": "[[workspace]]/_posts",
+      "filePrefix": "yyyy-MM-dd"
     }
   ],
-  "frontMatter.git.enabled": true
+  "frontMatter.content.snippets": {
+    "YouTube Video (Responsive)": {
+      "description": "Responsive Minimal Mistakes YouTube embed using just the video ID",
+      "body": [
+        "{% include video id=\"[[&id]]\" provider=\"youtube\" %}"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "title": "YouTube Video ID",
+          "type": "string",
+          "default": ""
+        }
+      ]
+    },
+    "Looping MP4 Clip": {
+      "description": "Muted autoplay looping MP4 clip (replaces heavy GIFs)",
+      "body": [
+        "{% include loop.html src=\"[[&src]]\" caption=\"[[&caption]]\" %}"
+      ],
+      "fields": [
+        {
+          "name": "src",
+          "title": "Video Path (e.g. /assets/images/.../clip.mp4)",
+          "type": "string",
+          "default": "/assets/images/"
+        },
+        {
+          "name": "caption",
+          "title": "Optional Caption",
+          "type": "string",
+          "default": ""
+        }
+      ]
+    },
+    "Lab Note Card": {
+      "description": "Front-matter-driven summary callout card",
+      "body": [
+        "{% include experiment-card.html %}"
+      ]
+    },
+    "Mistake Knowledge Callout": {
+      "description": "Warning callout box for documenting what broke and why",
+      "body": [
+        "> **Mistake Knowledge:** [[&note]]",
+        "{: .notice--warning}"
+      ],
+      "fields": [
+        {
+          "name": "note",
+          "title": "Lesson Earned",
+          "type": "string",
+          "default": ""
+        }
+      ]
+    }
+  }
 }

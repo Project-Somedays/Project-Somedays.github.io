@@ -13,8 +13,7 @@ header:
 tags:
   - blender-biz
   - create-with-clint
-toc: true
-draft: true
+published: false
 ---
 
 {% include experiment-card.html %}
@@ -22,10 +21,10 @@ draft: true
 > Created for the weekly Create with Clint / pwnisher community — check out his [YouTube channel](https://www.youtube.com/c/pwnisher) or join [the Discord](https://discord.com/channels/673719770410909696/688444060737994785/922141725944872980).
 
 ## The Result
-<!-- [![Watch the video](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://youtu.be/YOUR_VIDEO_ID) -->
+<!-- {% include video id="YOUR_VIDEO_ID" provider="youtube" %} -->
 
 ## What Clicked (How It Actually Works)
-<!-- Focus on the conceptual system or mental model behind the breakthrough. Drop node/modifier screenshots or GIFs here. -->
+<!-- Focus on the conceptual system or mental model behind the breakthrough. Drop node/modifier screenshots or short looping MP4s here. -->
 
 ## Mistake Knowledge (What Broke & Why)
 <!-- Exploded sims, bad topology, wrong scales, and the fixes you earned. -->
