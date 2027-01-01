@@ -2,10 +2,12 @@
   "taxonomy": {
     "categories": [],
     "tags": [
+      "3d-printing",
       "animation",
       "blender-biz",
       "blender-python",
       "cad",
+      "cam",
       "cannonjs",
       "compositor",
       "crappy-photoshop",
@@ -18,6 +20,7 @@
       "modelling",
       "p5js",
       "physics-sims",
+      "recode-rethink",
       "reverse-engineering",
       "rigging",
       "sculpting",

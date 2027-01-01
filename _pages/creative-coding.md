@@ -3,39 +3,39 @@ permalink: /creative-coding/
 title: "Creative Coding and Generative Art"
 toc: true
 toc_sticky: true
-layout: tag
+layout: archive
+show_excerpts: true
 entries_layout: grid
 classes: wide
 author_profile: false
-taxonomy: creative-coding
 sidebar:
     nav: "creative_coding_nav"
 ---
 # What the heck is Creative Coding?
 
-## Creative Coding: 💻✨
+## Creative Coding
 
-Creative coding is the art of wielding programming languages as a tool for artistic exploration. It's where logic meets aesthetics, producing digital experiences that transcend traditional software development. 🎨🚀
+Creative coding is the art of wielding programming languages as a tool for artistic exploration. It's where logic meets aesthetics, producing digital experiences that transcend traditional software development.
 
-We use code to sculpt visuals, orchestrate sounds, and design interactive environments, pushing the boundaries of what's possible in digital art and performance. 🎶🌐
+We use code to sculpt visuals, orchestrate sounds, and design interactive environments, pushing the boundaries of what's possible in digital art and performance
 
 Think of it as crafting digital experiences with code, where the output is expressive, evocative, and often unexpected. 🤯
 
-## Generative Art: 🤖🌀
+## Generative Art
 
-Generative art employs algorithms and autonomous systems to produce artwork, where the artist defines the rules, and the computer generates the variations. 🌟
+Generative art employs algorithms and autonomous systems to produce artwork, where the artist defines the rules, and the computer generates the variations.
 
-It's a process of setting parameters and witnessing the emergence of complex patterns and forms, often revealing intricate and surprising results. 🤩
+It's a process of setting parameters and witnessing the emergence of complex patterns and forms, often revealing intricate and surprising results.
 
-Essentially, we're building systems that create art, exploring the potential of computational creativity. 🌸
+Essentially, we're building systems that create art, exploring the potential of computational creativity.
 
 ## What languages do I use?
 
-**p5.js (javascript/typescript):** ✏️ Your friendly neighborhood sketchpad! Perfect for quick, interactive 2D visuals and learning the basics. It's like finger painting with code, super accessible and fun! 🎉
+**p5.js (javascript/typescript):** Your friendly neighborhood sketchpad! Perfect for quick, interactive 2D visuals and learning the basics. It's like finger painting with code, super accessible and fun!
 
-**Processing (Java):** 💪 The OG creative coding powerhouse! Offers a robust environment for 2D and 3D exploration. It's like a well-equipped art studio, with lots of tools and depth. 🌀
+**Processing (Java):** The OG creative coding powerhouse! Offers a robust environment for 2D and 3D exploration. It's like a well-equipped art studio, with lots of tools and depth.
 
-**Three.js (javascript/typescript):** 🌐✨ Dive into the 3D realm! It's like building your own virtual reality sandbox, with stunning visuals and endless possibilities for immersive experiences. 🚀
+**Three.js (javascript/typescript):** Dive into the 3D realm! It's like building your own virtual reality sandbox, with stunning visuals and endless possibilities for immersive experiences.
 
 ## What should I use?
 
@@ -55,3 +55,9 @@ Essentially, we're building systems that create art, exploring the potential of 
 | Development Environment | Browser based or simple text editor | Java IDEs or p5.js web editor | Requires understanding of javascript development and build tools |
 
 ## All Creative Coding Projects
+
+<div class="entries-grid">
+  {% for post in site.tags['creative-coding'] %}
+    {% include archive-single.html type="grid" %}
+  {% endfor %}
+</div>

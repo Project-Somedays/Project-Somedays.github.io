@@ -1,8 +1,7 @@
 ---
 permalink: /threejs/
 title: "Threejs"
-layout: tag
-taxonomy: threejs
+layout: archive
 show_excerpts: true
 entries_layout: grid
 classes: wide
@@ -30,4 +29,10 @@ Bruno Simon's [Three.js Journey](https://threejs-journey.com/) though I keep dis
 
 
 # All Articles
+
+<div class="entries-grid">
+  {% for post in site.tags['threejs'] %}
+    {% include archive-single.html type="grid" %}
+  {% endfor %}
+</div>
 

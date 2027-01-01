@@ -1,8 +1,7 @@
 ---
 permalink: /p5js/
 title: "p5js"
-layout: tag
-taxonomy: p5js
+layout: archive
 show_excerpts: true
 entries_layout: grid
 classes: wide
@@ -34,3 +33,9 @@ I can highly recommend the following sources:
 <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=G2PBPynRtlYz7090&amp;list=PL0beHPVMklwgMz4Z-mNp4_udo9mjBk7pn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## All Project Walkthroughs
+
+<div class="entries-grid">
+  {% for post in site.tags['p5js'] %}
+    {% include archive-single.html type="grid" %}
+  {% endfor %}
+</div>

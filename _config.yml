@@ -62,7 +62,7 @@ author:
   bio    : "Creative Coder, Maker, App Developer, Eternal Blender Student, Course Designer, Teacher in remission, Full-time Science Communicator. Slave to many passions."
   links:
     - label: "LinkedIn"
-      icon: "fas fa-brands fa-linkedin-in"
+      icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/pete-newman/"
     - label: "X"
       icon: "fab fa-fw fa-x-twitter"
@@ -89,7 +89,7 @@ author:
 footer:
   links:
     - label: "LinkedIn"
-      icon: "fas fa-brands fa-linkedin-in"
+      icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/pete-newman/"
     - label: "X"
       icon: "fab fa-fw fa-x-twitter"
