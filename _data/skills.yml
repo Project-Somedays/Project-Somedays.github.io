@@ -101,6 +101,46 @@ creative_coding:
           stage: "Exploring"
           focus: "Fast-loop prototyping to chase curiosity before perfectionism stalls momentum."
 
+app_dev:
+  title: "App Dev Tool Belt"
+  intro: "Climbing the ladder from spreadsheets to full-stack apps—mastering data modelling first so UI and AI workflows actually stick."
+  branches:
+    - name: "Data & Backend"
+      summary: "Getting the tables, keys, and relationships right before worrying about pretty buttons."
+      skills:
+        - name: "Database Design"
+          tag: "database-design"
+          stage: "Building Fluency"
+          focus: "Relational thinking, ERDs in dbdiagram.io, keys, and clean schemas honed in Google Sheets."
+        - name: "Supabase"
+          tag: "supabase"
+          stage: "Exploring"
+          focus: "Postgres backends, auth, row-level security, and fast full-stack prototyping."
+
+    - name: "No-Code & Low-Code"
+      summary: "Shipping useful tools quickly while learning how data and UI talk to each other."
+      skills:
+        - name: "Google AppSheet"
+          tag: "appsheet"
+          stage: "Building Fluency"
+          focus: "Data-first rapid apps where auto-generated UI lets you focus on schema and workflows."
+        - name: "Power Apps"
+          tag: "power-apps"
+          stage: "Building Fluency"
+          focus: "Custom reactive UIs using Excel-like Power Fx formulas, state, and connectors."
+
+    - name: "Vibe-Coded Full-Stack"
+      summary: "Pairing real foundations with agentic AI to go from blank slate to working app in a day."
+      skills:
+        - name: "Flutter & Dart"
+          tag: "flutter"
+          stage: "Exploring"
+          focus: "Cross-platform UI, state, and playful consumer-grade web/mobile apps."
+        - name: "Vibe-Coding"
+          tag: "vibe-coding"
+          stage: "Exploring"
+          focus: "Plan-first collaboration with agentic AI—fast loops grounded in real system architecture."
+
 making:
   title: "Making & Physical Prototyping"
   intro: "Turning digital files into sawdust, magnets, and plastic things you can actually drop on your foot."

@@ -28,6 +28,12 @@ As this skill tree grows, it's also the map behind the virtual tool-belt breakdo
 
 ---
 
+## {{ site.data.skills.app_dev.title }}
+
+{% include skill-tree.html tree_key="app_dev" %}
+
+---
+
 ## {{ site.data.skills.making.title }}
 
 {% include skill-tree.html tree_key="making" %}

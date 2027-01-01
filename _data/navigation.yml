@@ -5,12 +5,12 @@ main:
     url: /blender/
   - title: "Creative Coding"
     url: /creative-coding/
+  - title: "App Dev"
+    url: /app-dev/
   - title: "Making & 3D"
     url: /3dprinting/
-  - title: "Tutorials"
+  - title: "Tutorials & Courses"
     url: /tutorials/
-  - title: "Courses"
-    url: /courses/
   - title: "About"
     url: /about/
 
@@ -39,3 +39,13 @@ blender_nav:
     url: /cwc-weeklies/
   - title: "Reverse Engineering Challenges"
     url: /rec-blender/
+
+app_dev_nav:
+  - title: "The App Dev Ladder"
+    url: /app-dev/
+  - title: "No-Code: Google AppSheet"
+    url: /appsheet/
+  - title: "Low-Code: Power Apps"
+    url: /power-apps/
+  - title: "Vibe-Coded: Flutter/Dart"
+    url: /flutter/

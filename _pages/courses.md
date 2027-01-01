@@ -4,6 +4,10 @@ title: "Courses"
 toc: true
 ---
 
+<div class="notice--info">
+  <strong>Heads up:</strong> Courses have moved in with Tutorials &mdash; check out the combined <a href="{{ '/tutorials/' | relative_url }}">Tutorials &amp; Courses</a> page!
+</div>
+
 # Crash Course CAD - Onshape and Fusion
 
 This is course is entirely free! We just ask that you register using this form: https://bit.ly/CrashCourseCADregistration
