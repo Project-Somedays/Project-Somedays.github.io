@@ -3,11 +3,10 @@ permalink: /rec-blender/
 title: "Reverse Engineering Challenges"
 toc: true
 toc_sticky: true
-layout: tag
+layout: archive
 entries_layout: grid
 show_excerpts: true
 classes: wide
-taxonomy: rec-blender
 author_profile: false
 sidebar:
     nav: "blender_nav"
@@ -15,7 +14,7 @@ sidebar:
 
 # Why Reverse Engineering Challenges?
 
-1. Learn fron the best
+1. Learn from the best
 2. Go beyond tutorial-hand-holding
 3. Get a grasp on the internal logic of the software
 
@@ -29,6 +28,14 @@ Reverse engineering, on the other hand, is a detective story. Instead of followi
 
 "Why is the geometry structured this way?"
 
-By exploring and analyzing the final product, you discover the logic behind the workflow. You learn about the decisions the artist made, the efficient techniques they used, and the hidden power of Blender's tools. It turns you from a follower into a problem-solver, equipping you with the skills to tackle any creative challenge.  It’s a process that builds true understanding and makes you a more versatile artist.
+By exploring and analyzing the final product, you discover the logic behind the workflow. You learn about the decisions the artist made, the efficient techniques they used, and the hidden power of Blender's tools. It turns you from a follower into a problem-solver, equipping you with the skills to tackle any creative challenge. It’s a process that builds true understanding and makes you a more versatile artist.
 
-# All Reverse Engineering Projects
+## All Reverse Engineering Projects
+
+<div class="entries-grid">
+  {% for post in site.tags['reverse-engineering'] %}
+    {% if post.tags contains 'blender-biz' %}
+      {% include archive-single.html type="grid" %}
+    {% endif %}
+  {% endfor %}
+</div>

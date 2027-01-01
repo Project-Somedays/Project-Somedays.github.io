@@ -3,12 +3,9 @@ permalink: /recode-rethink/
 title: "Recode Rethink"
 toc: true
 toc_sticky: true
-layout: tag
-entries_layout: grid
-show_excerpts: true
+layout: single
 classes: wide
 author_profile: false
-taxonomy: recode-rethink
 sidebar:
     nav: "creative_coding_nav"
 ---
@@ -46,4 +43,4 @@ And if I know anything about learning, it's that losing momentum can mean disast
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=ojUdyrL7Zowml7AQ&amp;list=PLFQlXhwnTBUHcs8e3aa_xdgYIcLzRAuyS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-# Check out my Recode Rethinks posts!
+*Written breakdowns for my Recode Rethink experiments are still in the backlog—watch this space!*

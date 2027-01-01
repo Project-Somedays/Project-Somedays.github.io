@@ -1,10 +1,11 @@
 ---
-title: "Create With Clint Weekly Challenge 195 - Invisible"
+title: "Fluid Sim Resolution, Initial Velocity & Splashing a Predator (CWC #195: Invisible)"
+excerpt: "Testing how fluid resolution acts like viscosity while drenching an invisible Predator at a bus stop."
 last_modified_at: 2025-05-10T16:20:02-05:00
 header:
   teaser: /assets/images/cwc/195-invisible/teaser.png
   image: /assets/images/cwc/195-invisible/banner.png
-tags: ["blender-biz", "create-with-clint"]
+tags: ["blender-biz", "create-with-clint", "physics-sims"]
 toc: true
 ---
 

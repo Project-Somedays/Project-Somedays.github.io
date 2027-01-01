@@ -1,5 +1,6 @@
 ---
-title: CWC 225 - Iconic / Famous Pose
+title: "3-Point Lighting, Instant Rigged Clothes & Alpha-Over Compositing (CWC #225: Iconic Pose)"
+excerpt: "Recreating Jeff Goldblum's iconic pose to test key/fill/edge lighting, solidified-mesh clothes, and alpha-over compositing."
 last_modified_at: 2026-03-27T16:20:02-05:00
 header:
   teaser: /assets/images/cwc/225-famous-pose/cwc-225-famous-pose-thumbnail.png
@@ -7,18 +8,13 @@ header:
 tags:
   - blender-biz
   - create-with-clint
-  - vfxbreakdown
+  - lighting
+  - compositor
+  - modelling
 toc: true
 preview: /assets/images/cwc/225-famous-pose/cwc-225-famous-pose-thumbnail.png
 draft: false
-keywords:
-  - compositor
-  - lighting
-  - meme
-excerpt: Recreating Jeff Goldblum's iconic pose with just 3 lights
 description: A quick VFX breakdown of a fun, silly project from when I was very short on time.
-categories:
-  - project-breakdown
 ---
 
 # Summary

@@ -1,0 +1,12 @@
+{% if page.focus or page.challenge or page.time_spent or page.render_time or page.concept %}
+<div class="notice--info">
+  <strong>Lab Note Card</strong>
+  <ul>
+    {% if page.focus %}<li><strong>Technical Focus:</strong> {{ page.focus }}</li>{% endif %}
+    {% if page.challenge %}<li><strong>Context / Prompt:</strong> {{ page.challenge }}</li>{% endif %}
+    {% if page.concept %}<li><strong>Concept:</strong> {{ page.concept }}</li>{% endif %}
+    {% if page.time_spent %}<li><strong>Time Spent:</strong> {{ page.time_spent }}</li>{% endif %}
+    {% if page.render_time %}<li><strong>Render Time:</strong> {{ page.render_time }}</li>{% endif %}
+  </ul>
+</div>
+{% endif %}

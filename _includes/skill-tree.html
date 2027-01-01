@@ -1,0 +1,29 @@
+{% assign tree = include.tree %}
+{% if tree.intro %}
+<p>{{ tree.intro }}</p>
+{% endif %}
+
+{% for branch in tree.branches %}
+<h3>{{ branch.name }}</h3>
+{% if branch.summary %}
+<p><em>{{ branch.summary }}</em></p>
+{% endif %}
+
+{% for skill in branch.skills %}
+{% assign skill_posts = site.tags[skill.tag] | sort: "date" | reverse %}
+<div class="notice--primary">
+  <strong><a href="{{ '/tags/' | relative_url }}#{{ skill.tag | slugify }}">{{ skill.name }}</a></strong>
+  {% if skill.stage %} <em>({{ skill.stage }})</em>{% endif %}
+  &mdash; {{ skill.focus }}
+  {% if skill_posts.size > 0 %}
+    <ul>
+      {% for post in skill_posts %}
+        <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <small>({{ post.date | date: "%Y-%m-%d" }})</small></li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p><small><em>Notes brewing in <code>_drafts</code> &mdash; watch this space.</em></small></p>
+  {% endif %}
+</div>
+{% endfor %}
+{% endfor %}

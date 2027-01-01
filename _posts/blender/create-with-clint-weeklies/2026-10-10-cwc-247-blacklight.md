@@ -1,26 +1,19 @@
 ---
-title: CWC 247 - Blacklight
+title: "Faking UV Blacklight Reveals with Alpha Masks & Mix Shaders (CWC #247: Blacklight)"
 description: Using inksplashes
 date: 2026-10-10T11:38:12.777Z
 preview: /assets/images/cwc/247-blacklight/cwc-247-blacklight-header.png
 tags:
   - blender-biz
   - create-with-clint
-categories:
-  - project-breakdown
+  - shaders
 last_modified_at: 2026-10-09T13:00:00.000Z
 header:
   teaser: /assets/images/cwc/247-blacklight/cwc-247-blacklight-teaser.png
   image: /assets/images/cwc/247-blacklight/cwc-247-blacklight-header.png
-excerpt: Don't ask questions you don't want answered
+excerpt: "Using ink-splatter masks and emissive mix shaders to reveal what a hotel bathroom hides under UV light."
 toc: true
 toc_sticky: false
-keywords:
-  - blender
-  - createwithclint
-  - shaders
-  - textures
-  - vfxbreakdown
 ---
 
 ## Summary
@@ -30,11 +23,11 @@ keywords:
 | Author          | Project Somedays                      |
 | Title           | Create With Clint Weekly Render Challenge 247 - Blacklight                                 |
 | 📅 Started      | 2026-10-05                            |
-| 📅 Completed    | 2025-10-09                            |
+| 📅 Completed    | 2026-10-09                            |
 | 🕒 Taken        | ~4hrs                                 |
 | Render🕒        | ~0.1hrs                                |
 | 🤯 Concept      | You do NOT want to look at a hotel toilet under blacklight....                             |
-| 🔎 Focus        | Technical Biz                         |
+| 🔎 Focus        | UV blacklight colour & alpha-masked emissive shaders |
 | 🖥️ Rig Deets    | 64GB RAM, 13th Gen Core i9, NVIDIA GeForce GTX 4060 Ti |
 
 >Created for the weekly Create with Clint/pwnisher community

@@ -17,7 +17,7 @@ title: Project Somedays
 subtitle: "Just Do Stuff"
 email: projectsomedays@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Hosting the creative and professional work of Pete of Project Somedays: Creative Coder, Maker, App Developer, Blender Beginner, Course Designer, Teacher in remission, Full-time Science Communicator. Slave to many passions.
+  The public learning notebook of Pete (Project Somedays): chipping away at the limits of my understanding through small experiments in Blender, creative coding, and making. Mistakes and systems-thinking included.
 twitter_username: ProjectSomedays
 github_username: Project-Somedays
 minimal_mistakes_skin: dark
@@ -27,7 +27,7 @@ search: true
 markdown: kramdown
 remote_theme: mmistakes/minimal-mistakes
 # Outputting
-permalink: /:categories/:title/
+permalink: /:title/
 paginate: 10 # amount of posts to show
 paginate_path: /page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
@@ -59,7 +59,7 @@ plugins:
 author:
   name   : "Pete Newman"
   avatar : "/assets/images/Project Somedays and Pete.jpg"
-  bio    : "Creative Coder, Maker, App Developer, Blender Beginner, Course Designer, Teacher in remission, Full-time Science Communicator. Slave to many passions."
+  bio    : "Creative Coder, Maker, App Developer, Eternal Blender Student, Course Designer, Teacher in remission, Full-time Science Communicator. Slave to many passions."
   links:
     - label: "LinkedIn"
       icon: "fas fa-brands fa-linkedin-in"

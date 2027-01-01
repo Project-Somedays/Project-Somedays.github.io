@@ -1,23 +1,21 @@
 ---
-title: CWC226 - Whimsical
+title: "Rigify Lessons, Auto-Key Hand Animation & Why Topology Matters (CWC #226: Whimsical)"
+excerpt: "A Knight Light pun turned into a lesson on Rigify meta-rigs, auto-keyed puppetry, and why bad topology bites back."
 last_modified_at: 2026-10-11T16:20:02-05:00
 header:
   teaser: /assets/images/cwc/226-whimsical/cwc-226-teaser.png
   image: /assets/images/cwc/226-whimsical/cwc-226-header.png
-excerpt: "There are worse fates than being turned into a Knight Light..."
 tags:
   - blender-biz
   - create-with-clint
   - modelling
+  - sculpting
   - rigging
-  - vfxbreakdown
-  - animating
+  - animation
 toc: true
 date: 2026-04-03T13:00:00.000Z
 description: "A VFX breakdown: modelling, rigging and animating a little looping tableau that pleased me."
 preview: /assets/images/cwc/226-whimsical/cwc-226-preview.png
-categories:
-  - project-breakdown
 ---
 
 ## The Final Result

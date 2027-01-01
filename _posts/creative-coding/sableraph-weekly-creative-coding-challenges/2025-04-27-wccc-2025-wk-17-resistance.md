@@ -1,5 +1,6 @@
 ---
-title: WCCChallenge 2025 Week 17 - Resistance
+title: "Fast-Loop Prototyping & Vibe-Coding in p5.js (WCCC 2025 Wk 17: Resistance)"
+excerpt: "Testing how fast you can ship a playful p5.js sketch when you lean into rapid vibe-coding."
 last_modified_at: 2025-04-27T16:20:02-05:00
 header:
   teaser: /assets/images/wccc/2025-wk17-resistance/teaser.png

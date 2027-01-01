@@ -1,10 +1,11 @@
 ---
-title: "Reverse Engineering Challenge - Kinetic Sculpture by Damien Beneteau V2"
+title: "Booleans, Emissive Ring Lights & Phase-Offset Loops (Reverse Engineering V2)"
+excerpt: "Second pass at the kinetic sculpture using boolean cutouts, emissive ring lights, and 120° phase offsets."
 last_modified_at: 2025-04-28T16:20:02-05:00
 header:
   teaser: /assets/images/blender-biz/2025-04-27-kinetic-sculpture/teaser2.png
   image: /assets/images/blender-biz/2025-04-27-kinetic-sculpture/banner2.png
-tags: ["blender-biz", "reverse-engineering"]
+tags: ["blender-biz", "reverse-engineering", "modelling", "animation", "lighting"]
 toc: true
 ---
 

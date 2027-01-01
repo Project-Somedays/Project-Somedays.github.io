@@ -1,12 +1,12 @@
 main:
-  - title: "Posts"
-    url: /posts/
-  - title: "3D Printing"
-    url: /3dprinting/
-  - title: "Creative Coding"
-    url: /creative-coding/
+  - title: "Tool Belt"
+    url: /skills/
   - title: "Blender Biz"
     url: /blender/
+  - title: "Creative Coding"
+    url: /creative-coding/
+  - title: "Making & 3D"
+    url: /3dprinting/
   - title: "Tutorials"
     url: /tutorials/
   - title: "Courses"
@@ -31,7 +31,7 @@ creative_coding_nav:
     url: /rec-coding/
 
 blender_nav:
-  - title: "Learning Blender in 2025"
+  - title: "Blender Tool Belt"
     url: /blender/
   - title: "pwnisher Community Render Challenges"
     url: /cwc-render-challenges/

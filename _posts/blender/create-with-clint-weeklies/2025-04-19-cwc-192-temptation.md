@@ -1,10 +1,11 @@
 ---
-title: "Create with Clint #193 - Temptation"
+title: "First Stabs at Character Rigging & Posing a Shiba Inu (CWC #193: Temptation)"
+excerpt: "Blocking a shoulder-angel scene, testing character rigging, and discovering texture painting needs to move up the list."
 last_modified_at: 2025-04-19T16:20:02-05:00
 header:
   teaser: /assets/images/cwc/193-temptation/teaser.png
   image: /assets/images/cwc/193-temptation/banner.png
-tags: ["blender-biz", "create-with-clint"]
+tags: ["blender-biz", "create-with-clint", "rigging"]
 toc: true
 ---
 
@@ -26,7 +27,7 @@ toc: true
 | 🔎 Focus        | Rigging and Posing        |
 | 🖥️Rig Deets     | 24GB RAM, 13th Gen Core i9, NVIDIA GeForce GTX 1080 |
 
-Created for the weekly Creat with Clint/pwnisher community
+Created for the weekly Create with Clint/pwnisher community
 
 Check out his awesome [YouTube channel](https://www.youtube.com/c/pwnisher)
 

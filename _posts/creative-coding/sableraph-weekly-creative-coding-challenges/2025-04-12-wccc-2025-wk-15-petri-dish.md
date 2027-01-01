@@ -1,5 +1,6 @@
 ---
-title: WCCChallenge 2025 Week 15 - Petri Dish
+title: "Writing a Generative Algorithm from Scratch—No AI! (WCCC 2025 Wk 15: Petri Dish)"
+excerpt: "Building a generative petri-dish algorithm step by step on solid ground—no AI shortcuts this week."
 last_modified_at: 2025-04-12T16:20:02-05:00
 header:
   teaser: /assets/images/wccc/2025-wk15-petri-dish/teaser.png

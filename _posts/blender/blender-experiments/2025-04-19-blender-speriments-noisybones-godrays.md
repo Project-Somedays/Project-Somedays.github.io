@@ -1,10 +1,11 @@
 ---
-title: "Blender Speriments - Noise Bones and Godrays"
+title: "Noise-Driven Armatures & Narrow-Light Godrays (Blender Speriments)"
+excerpt: "Quick hour-long test pairing noise-driven bones with narrow area lights for clearer volumetric godrays."
 last_modified_at: 2025-04-19T13:00
 header:
   teaser: /assets/images/blender-biz/2025-04-18-ik-godrays/teaser.png
   image: /assets/images/blender-biz/2025-04-18-ik-godrays/banner.png
-tags: ["blender-biz", "inverse-kinematics", "godrays"]
+tags: ["blender-biz", "rigging", "lighting"]
 toc: true
 ---
 

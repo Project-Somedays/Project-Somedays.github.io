@@ -1,5 +1,6 @@
 ---
-title: "What happened to my donut?! Distortion in Three.js"
+title: "Accessing Mesh Vertices in Three.js: What Happened to My Donut?!"
+excerpt: "Pokin' around inside Three.js BufferGeometry vertices until a perfectly good torus turned delightfully weird."
 last_modified_at: 2025-04-06T16:20:02-05:00
 header:
   teaser: /assets/images/coding/2025-04-06-distorted-donut/teaser.png

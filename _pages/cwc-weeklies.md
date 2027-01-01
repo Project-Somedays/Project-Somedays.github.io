@@ -19,7 +19,7 @@ Apart from a month-long thing twice a year, the community votes on a different p
 
 Join us on Discord - [Create with Clint](https://www.youtube.com/redirect?event=channel_description&redir_token=QUFFLUhqbjdmcGhJb0JMM3BSc1dvc2JwMWdaT0VGdF9QUXxBQ3Jtc0trVGNmZ0FWSjZRcHFLb3h1M1pheUdfWWx6SnNsajJ1djJEQUx2YWI3bGg2YkVJU29oU05uS0VJZE1hVjJCTkh0dkZPV05aanItVE9TaXo4SDAxazdheC12OUdKanEwYU56R3RDT0xEbTN0ZFRscUYzWQ&q=https%3A%2F%2Fdiscord.gg%2FuqTcJDy)
 
-## Recent Submissions
+## Recent Skill Studies
 
 <div class="entries-grid">
   {% for post in site.tags['create-with-clint'] %}
@@ -27,7 +27,77 @@ Join us on Discord - [Create with Clint](https://www.youtube.com/redirect?event=
   {% endfor %}
 </div>
 
-## Every Challenge On Record
+## My 2025–2026 Challenge Log
+
+| Challenge # | Date | Challenge Title | Technical Focus | Write-up | Result |
+|:--- |:--- |:--- |:--- |:---: |:---: |
+| #188 | 2025-02-01 | 🍄Spores🍄 | Subsurface scattering, wave modifiers, hair particles | [Lab Note]({% post_url blender/create-with-clint-weeklies/2025-03-29-cwc188-spores %}) | - |
+| #189 | 2025-03-22 | 🪜 SHELF 🪜 | Area lighting, storytelling & camera pacing | [Lab Note]({% post_url blender/create-with-clint-weeklies/2025-03-28-cwc189-shelf %}) | - |
+| #190 | 2025-03-29 | 💥Impact 💥 | Rigid body substeps & cell fracture | [Lab Note]({% post_url blender/create-with-clint-weeklies/2025-04-02-cwc-190-impact %}) | - |
+| #191 | 2025-04-05 | Lone | Multi-camera timelines, weight painting & cloth sims | [Lab Note]({% post_url blender/create-with-clint-weeklies/2025-04-05-cwc-191-lone %}) | - |
+| #192 | 2025-04-12 | 💨Accelerate💨 | Baking rigid body sims & pivoting fast | [Lab Note]({% post_url blender/create-with-clint-weeklies/2025-04-18-cwc-192-accelerate %}) | - |
+| #193 | 2025-04-19 | 😯Temptation 😯 | First stabs at rigging & posing | [Lab Note]({% post_url blender/create-with-clint-weeklies/2025-04-19-cwc-192-temptation %}) | - |
+| #193A | 2025-04-19 | Technical Challenge 5 | - | - | - |
+| #194 | 2025-05-03 | 🪓Chop 🪓 | Weight painting & offset animation loops | [Lab Note]({% post_url blender/create-with-clint-weeklies/2025-05-03-cwc-194-chop %}) | - |
+| #195 | 2025-05-10 | 🫥Invisible 🫥 | Fluid sim resolution & initial velocity | [Lab Note]({% post_url blender/create-with-clint-weeklies/2025-05-10-cwc-195-invisibleV2 %}) | - |
+| #196 | 2025-05-17 | 🏗️Unfinished 🏗️ | Lattice modifier & basic sculpting *(draft)* | - | - |
+| #197 | 2025-05-24 | 🏃Escape 🏃 | Sculpt masking, tentacle rigging & eye shape keys | [Lab Note]({% post_url blender/create-with-clint-weeklies/2025-05-30-cwc-197-escape %}) | - |
+| #198 | 2025-05-31 | 👌Meme 👌 | Sculpting *(draft)* | - | - |
+| #199 | 2025-06-07 | 🎲Risk 🎲 | - | - | - |
+| #200 | 2025-06-14 | WEEKLY CHALLENGE 200!! | Reimagine #100–199 | Write-up To Come! | - |
+| #201 | 2025-06-21 | 👺Mask 👺 | Mixamo animations *(draft)* | Article TBD | - |
+| #202 | 2025-06-28 | 🛤️Path 🛤️ | - | - | - |
+| #203 | 2025-07-05 | 🧭Expedition 🧭 | - | - | - |
+| #204 | 2025-07-12 | 🌺Bloom 🌺 | Sculpted shape keys & distance shaders | [Lab Note]({% post_url blender/create-with-clint-weeklies/2025-07-14-cwc-204-bloom %}) | - |
+| #205 | 2025-07-19 | 💥Burst 💥 | Physics sim / cell fracture *(draft)* | Write-up To Come! | - |
+| #206 | 2025-07-26 | ☠️Cursed ☠️ | - | Write-up To Come! | - |
+| #207 | 2025-09-06 | 🗑️Scavenger 🗑️ | Geometry Nodes surface tracking *(draft)* | - | - |
+| #208 | 2025-09-20 | 💔Left Behind 💔 | Rigging *(draft)* | Write-up To Come! | - |
+| #209 | 2025-09-27 | 💉Cure💉 | - | Write-up To Come! | - |
+| #210 | 2025-10-04 | 💿2000's 💿 | - | - | - |
+| #211 | 2025-10-11 | 🤬Fury 🤬 | - | - | - |
+| #212 | 2025-10-18 | ❤️‍🔥Aura ❤️‍🔥 | - | - | - |
+| #213 | 2025-10-25 | 📦✂️🧵Homemade Halloween Costume 📦✂️🧵 | *TBD* | Write-up To Come! | 🥈 |
+| #214 | 2025-11-02 | Suit Up Challenge! | 28-prompt modelling & texturing challenge | - | - |
+| #215 | 2025-11-29 | 🏰Tower 🏰 | *TBD* | Write-up To Come! | - |
+| #216A | 2025-12-06 | 🚪Door 🚪 | *TBD* | Write-up To Come! | - |
+| #216B | 2025-12-13 | 🐚Shell 🐚 | *TBD* | Write-up To Come! | - |
+| #217 | 2025-12-20 | 🦌Rankin-Bass Style Scene🦌 | *TBD (Rudolph 1964 style)* | Write-up To Come! | - |
+| #218 | 2025-12-27 | 🕯️💡Evolve 🕯️💡 | - | - | - |
+| #219 | 2026-01-03 | 🔆Caustics 🔆 | *TBD* | Write-up To Come! | - |
+| #220 | 2026-01-10 | 🔀 Anachronism 🔀 | *TBD* | Write-up To Come! | - |
+| #221 | 2026-01-17 | 🥊Dodge 🥊 | *TBD* | Write-up To Come! | - |
+| #222 | 2026-01-24 | 🦗Insect 🦗 | *TBD* | Write-up To Come! | - |
+| #223 | 2026-01-24 | 👑Judgement 👑 | *TBD* | Write-up To Come! | - |
+| #224 | 2026-03-14 | Turn an Everyday Object into a Spaceship 2.0 | - | - | - |
+| #225 | 2026-03-21 | 🕺Iconic / Famous Pose 🕺 | 3-point lighting, rigged clothes & alpha-over | [Lab Note]({% post_url blender/create-with-clint-weeklies/2026-03-27-cwc-225-iconic-or-famous-pose %}) | - |
+| #226 | 2026-03-28 | 🧚Whimsical 🧚 | Rigify, hand-key animation & topology | [Lab Note]({% post_url blender/create-with-clint-weeklies/2026-09-28-cwc-226-whimsical %}) | - |
+| #227 | 2026-04-04 | 🎊Festive 🎊 | *TBD* | Write-up To Come! | - |
+| #228 | 2026-04-11 | 🚨Beacon 🚨 | *TBD* | Write-up To Come! | - |
+| #229 | 2026-04-18 | 🗺️Journey 🗺️ | *TBD* | Write-up To Come! | - |
+| #230 | 2026-04-25 | 🟥Monochromatic (Single Color) 🟥 | *TBD* | Write-up To Come! | - |
+| #231 | 2026-05-02 | ⛓️‍💥Unleashed ⛓️‍💥 | *TBD* | Write-up To Come! | - |
+| #232 | 2026-05-09 | 🔧Modification 🔧 | *TBD* | Write-up To Come! | - |
+| #233 | 2026-05-16 | 🌳Tree House 🌳 | *TBD* | Write-up To Come! | 🏆 |
+| #234 | 2026-05-23 | 🥸Disguise 🥸 | *TBD* | Write-up To Come! | - |
+| #235 | 2026-05-30 | 🕯️Single Light Source 🕯️ | *TBD* | Write-up To Come! | - |
+| #236 | 2026-06-06 | 🏬Liminal Space 2.0 🏬 | *TBD* | Write-up To Come! | - |
+| #237 | 2026-06-13 | 🎣Fishing 🎣 | *TBD* | Write-up To Come! | - |
+| #238 | 2026-06-20 | Climb 🧗 | *TBD* | Write-up To Come! | - |
+| #239 | 2026-06-27 | 🦷Teeth 🦷 | *TBD* | Write-up To Come! | - |
+| #240 | 2026-07-04 | 🟥🟦🟨Only Primary Colors🟥🟦🟨 | *TBD* | Write-up To Come! | - |
+| #241 | 2026-07-11 | 💥Critical Hit 💥 | *TBD* | Write-up To Come! | 🏆 |
+| #242 | 2026-07-18 | 🌠Anomaly 🌠 | *TBD* | Write-up To Come! | - |
+| #243 | 2026-07-25 | 🃏Card Art Challenge🃏 | *TBD (TCG card reimagining)* | Write-up To Come! | - |
+| #244 | 2026-08-12 | 🔋Battery 🔋 | NLA Editor *(draft)* | Write-up To Come! | - |
+| #245 | 2026-08-19 | Rusty | *TBD* | Write-up To Come! | - |
+| #246 | 2026-08-26 | Skateboard | Mixamo rigging & composition *(draft)* | Write-up To Come! | - |
+| #247 | 2026-09-02 | Blacklight | UV colour & alpha-masked emissive shaders | [Lab Note]({% post_url blender/create-with-clint-weeklies/2026-10-10-cwc-247-blacklight %}) | - |
+
+## Pre-2025 Challenge Archive
+
+<details markdown="1">
+<summary>Challenges #1–#187 (before I joined in 2025)</summary>
 
 | Challenge # | Date | Challenge Title | Description | Submission | Submission Date | Result |
 |:--- |:---  | :---   | :---         | :---:       |:---:    | :---: |
@@ -219,65 +289,5 @@ Join us on Discord - [Create with Clint](https://www.youtube.com/redirect?event=
 | #185 | 2025-01-11 | 🚠Cables 🚠 | "" | - | - | - |
 | #186 | 2025-01-18 | 🪐Rings🪐 | "" | - | - | - |
 | #187 | 2025-01-25 | ⚡️Shock ⚡️ | "" | - | - | - |
-| #188 | 2025-02-01 | 🍄Spores🍄 | "" | [See my submission]({% post_url blender/create-with-clint-weeklies/2025-03-29-cwc188-spores %}) | 2025-03-29 | - |
-| #189 | 2025-03-22 | 🪜 SHELF 🪜 | "" | [See my submission]({% post_url blender/create-with-clint-weeklies/2025-03-28-cwc189-shelf %}) | 2025-03-28 | - |
-| #190 | 2025-03-29 | 💥Impact 💥 | "" | [See my submission]({% post_url blender/create-with-clint-weeklies/2025-04-02-cwc-190-impact %}) | 2025-04-02 | - |
-| #191 | 2025-04-05 | Lone | "" | [See my submission]({% post_url blender/create-with-clint-weeklies/2025-04-05-cwc-191-lone %}) | 2025-04-05 | - |
-| #192 | 2025-04-12 | 💨Accelerate💨 | "" | [See my submission]({% post_url blender/create-with-clint-weeklies/2025-04-18-cwc-192-accelerate %}) | 2025-04-18 | - |
-| #193 | 2025-04-19 | 😯Temptation 😯 | "" | - | - | - |
-| #193A | 2025-04-19 | Technical Challenge 5 | "" | - | - | - |
-| #194 | 2025-05-03 | 🪓Chop 🪓 | "" | [See my submission]({% post_url blender/create-with-clint-weeklies/2025-05-03-cwc-194-chop %}) | 2025-05-03 | - |
-| #195 | 2025-05-10 | 🫥Invisible 🫥 | "" | [See my submission]({% post_url blender/create-with-clint-weeklies/2025-05-10-cwc-195-invisibleV2 %}) | 2025-05-10 | - |
-| #196 | 2025-05-17 | 🏗️Unfinished 🏗️ | "" | - | - | - |
-| #197 | 2025-05-24 | 🏃Escape 🏃 | "" | [See my submission]({% post_url blender/create-with-clint-weeklies/2025-05-30-cwc-197-escape %}) | 2025-05-30 | - |
-| #198 | 2025-05-31 | 👌Meme 👌 | "" | - | - | - |
-| #199 | 2025-06-07 | 🎲Risk 🎲 | "" | - | - | - |
-| #200 | 2025-06-14 | WEEKLY CHALLENGE 200!! | 🎉 Reimagine any submission from challenges #100-199! | [See my submission]({% post_url blender/create-with-clint-weeklies/2025-03-28-cwc189-shelf %}) | - | - |
-| #201 | 2025-06-21 | 👺Mask 👺 | "" | Article TBD | - | - |
-| #202 | 2025-06-28 | 🛤️Path 🛤️ | "" | - | - | - |
-| #203 | 2025-07-05 | 🧭Expedition 🧭 | "" | - | - | - |
-| #204 | 2025-07-12 | 🌺Bloom 🌺 | "" | [See my submission]({% post_url blender/create-with-clint-weeklies/2025-07-14-cwc-204-bloom %}) | 2025-07-14 | - |
-| #205 | 2025-07-19 | 💥Burst 💥 | "" | [See my submission]({% post_url blender/create-with-clint-weeklies/2025-03-28-cwc189-shelf %}) | - | - |
-| #206 | 2025-07-26 | ☠️Cursed ☠️ | "" | Write-up To Come! | - | - |
-| #207 | 2025-09-06 | 🗑️Scavenger 🗑️ | "" | - | - | - |
-| #208 | 2025-09-20 | 💔Left Behind 💔 | "" | Write-up To Come! | - | - |
-| #209 | 2025-09-27 | 💉Cure💉 | "" | Write-up To Come! | - | - |
-| #210 | 2025-10-04 | 💿2000's 💿 | "" | - | - | - |
-| #211 | 2025-10-11 | 🤬Fury 🤬 | "" | - | - | - |
-| #212 | 2025-10-18 | ❤️‍🔥Aura ❤️‍🔥 | "" | - | - | - |
-| #213 | 2025-10-25 | 📦✂️🧵Homemade Halloween Costume 📦✂️🧵 | "" | Write-up To Come! | - | 🥈 |
-| #214 | 2025-11-02 | Suit Up Challenge! | Working through a curated list of 28 prompts designed to test your modeling and texturing skills. Each prompt features an item a seasoned adventurer might carry, and by the end of the month, you’ll have a fully equipped adventurer! | - | - | - |
-| #215 | 2025-11-29 | 🏰Tower 🏰 | "" | Write-up To Come! | - | - |
-| #216A | 2025-12-06 | 🚪Door 🚪 | "" | Write-up To Come! | - | - |
-| #216B | 2025-12-13 | 🐚Shell 🐚 | "" | Write-up To Come! | - | - |
-| #217 | 2025-12-20 | 🦌Rankin-Bass Style Scene🦌 | Rudolph 1964 style | Write-up To Come! | - | - |
-| #218 | 2025-12-27 | 🕯️💡Evolve 🕯️💡 | Rudolph 1964 style | - | - | - |
-| #219 | 2026-01-03 | 🔆Caustics 🔆 | "" | Write-up To Come! | - | - |
-| #220 | 2026-01-10 | 🔀 Anachronism 🔀 | Something in a time period it doesn't belong | Write-up To Come! | - | - |
-| #221 | 2026-01-17 | 🥊Dodge 🥊 | "" | Write-up To Come! | - | - |
-| #222 | 2026-01-24 | 🦗Insect 🦗 | "" | Write-up To Come! | - | - |
-| #223 | 2026-01-24 | 👑Judgement 👑 | "" | Write-up To Come! | - | - |
-| #224 | 2026-03-14 | Turn an Everyday Object into a Spaceship 2.0 | "" | - | - | - |
-| #225 | 2026-03-21 | 🕺Iconic / Famous Pose 🕺 | "" | [See my submission]({% post_url blender/create-with-clint-weeklies/2026-03-27-cwc-225-iconic-or-famous-pose %}) | - | - |
-| #226 | 2026-03-28 | 🧚Whimsical 🧚 | "" | [See my submission]({% post_url blender/create-with-clint-weeklies/2026-09-28-cwc-226-whimsical %}) | - | - |
-| #227 | 2026-04-04 | 🎊Festive 🎊 | "" | Write-up To Come! | - | - |
-| #228 | 2026-04-11 | 🚨Beacon 🚨 | "" | Write-up To Come! | - | - |
-| #229 | 2026-04-18 | 🗺️Journey 🗺️ | "" | Write-up To Come! | - | - |
-| #230 | 2026-04-25 | 🟥Monochromatic (Single Color) 🟥 | "" | Write-up To Come! | - | - |
-| #231 | 2026-05-02 | ⛓️‍💥Unleashed ⛓️‍💥 | "" | Write-up To Come! | - | - |
-| #232 | 2026-05-09 | 🔧Modification 🔧 | "" | Write-up To Come! | - | - |
-| #233 | 2026-05-16 | 🌳Tree House 🌳 | "" | Write-up To Come! | - | 🏆 |
-| #234 | 2026-05-23 | 🥸Disguise 🥸 | "" | Write-up To Come! | - | - |
-| #235 | 2026-05-30 | 🕯️Single Light Source 🕯️ | "" | Write-up To Come! | - | - |
-| #236 | 2026-06-06 | 🏬Liminal Space 2.0 🏬 | "" | Write-up To Come! | - | - |
-| #237 | 2026-06-13 | 🎣Fishing 🎣 | "" | Write-up To Come! | - | - |
-| #238 | 2026-06-20 | Climb 🧗 | "" | Write-up To Come! | - | - |
-| #239 | 2026-06-27 | 🦷Teeth 🦷 | "" | Write-up To Come! | - | - |
-| #240 | 2026-07-04 | 🟥🟦🟨Only Primary Colors🟥🟦🟨 | "" | Write-up To Come! | - | - |
-| #241 | 2026-07-11 | 💥Critical Hit 💥 | "" | Write-up To Come! | - | 🏆 |
-| #242 | 2026-07-18 | 🌠Anomaly 🌠 | "" | Write-up To Come! | - | - |
-| #243 | 2026-07-25 | 🃏Card Art Challenge🃏 | Reimagine a TCG Card's Art (Pokémon, MTG, Yu-Gi-Oh, etc...) | Write-up To Come! | - | - |
-| #244 | 2026-08-12 | 🔋Battery 🔋 | "" | Write-up To Come! | - | - |
-| #245 | 2026-08-19 | Rusty | "" | Write-up To Come! | - | - |
-| #246 | 2026-08-26 | Skateboard | "" | Write-up To Come! | - | - |
-| #247 | 2026-09-02 | Blacklight | "" | Write-up To Come! | - | - |
+
+</details>

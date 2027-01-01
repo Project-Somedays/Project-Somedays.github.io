@@ -1,10 +1,11 @@
 ---
-title: "Reverse Engineering Challenge - Kinetic Sculpture by Damien Beneteau"
+title: "Driving Kinetic Motion with Trig Functions in Blender (Reverse Engineering)"
+excerpt: "Borrowing sine waves from creative coding to reverse-engineer Damien Beneteau's kinetic sculpture."
 last_modified_at: 2025-04-28T16:20:02-05:00
 header:
   teaser: /assets/images/blender-biz/2025-04-27-kinetic-sculpture/teaser.png
   image: /assets/images/blender-biz/2025-04-27-kinetic-sculpture/banner.png
-tags: ["blender-biz", "reverse-engineering"]
+tags: ["blender-biz", "reverse-engineering", "animation", "lighting"]
 toc: true
 ---
 

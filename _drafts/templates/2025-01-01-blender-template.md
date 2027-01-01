@@ -1,49 +1,36 @@
 ---
-title: title
-description: ""
-date: 2026-10-11T07:22:54.175Z
-preview: ""
-tags: []
-categories: []
-last_modified_at: null
+title: "Skill First — Playful Hook (CWC #XXX: Prompt)"
+excerpt: "One-line takeaway or question this experiment set out to crack."
+focus: ""
+challenge: "Create With Clint Weekly #XXX — Prompt"
+time_spent: "~Xh"
+render_time: ""
+concept: ""
+last_modified_at:
 header:
-  teaser: ""
-  image: ""
-excerpt: ""
+  teaser:
+  image:
+tags:
+  - blender-biz
+  - create-with-clint
 toc: true
 toc_sticky: true
-keywords: ""
+draft: true
 ---
 
-## The Final Result
-<!-- [![Watch the video](https://img.youtube.com/vi/4eS8dGd9_TI/maxresdefault.jpg)](https://youtu.be/4eS8dGd9_TI) -->
+{% include experiment-card.html %}
 
-## Summary
+## The Result
+<!-- [![Watch the video](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://youtu.be/YOUR_VIDEO_ID) -->
 
-| Biz             | Biz Biz                               |
-|:--------        | :---------                            |
-| Author          | Project Somedays                      |
-| Title           | TITLE                                 |
-| 📅 Started      | 2025-03-23                            |
-| 📅 Completed    | 2025-03-23                            |
-| 🕒 Taken        | ~6hrs                                 |
-| Render🕒        | ~10hrs                                |
-| 🤯 Concept      | The Story                             |
-| 🔎 Focus        | Technical Biz                         |
-| 🖥️ Rig Deets    | 64GB RAM, 13th Gen Core i9, NVIDIA GeForce GTX 4060 Ti |
+## What Clicked (How It Actually Works)
 
->Created for the weekly Create with Clint/pwnisher community
->
->Check out his awesome [YouTube channel](https://www.youtube.com/c/pwnisher) or better yet, join [the discord community!](https://discord.com/channels/673719770410909696/688444060737994785/922141725944872980)
+## Mistake Knowledge (What Broke & Why)
 
-### 🎓Lessons Learned🎓
+## Next Rabbit Holes
+- 
 
-### Resources
-
-- Models
-- Music
-- SoundFX
-
-### TODO:
-
-### 🪵Dev Log🪵
+## Resources & Credits
+- Models:
+- Music:
+- SoundFX:

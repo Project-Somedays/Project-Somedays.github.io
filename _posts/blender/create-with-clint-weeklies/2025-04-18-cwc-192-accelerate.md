@@ -1,10 +1,11 @@
 ---
-title: "Create with Clint Weekly Challenge 192 - Accelerate"
+title: "Baking Rigid Body Sims & Knowing When to Pivot (CWC #192: Accelerate)"
+excerpt: "Two abandoned soft-body ideas later: baking rigid-body collisions to keyframes and spotting rogue convex hulls."
 last_modified_at: 2025-04-18T16:20:02-05:00
 header:
   teaser: /assets/images/cwc/192-accelerate/teaser.png
   image: /assets/images/cwc/192-accelerate/banner.png
-tags: ["blender-biz", "physics-sims", "create-with-clint"]
+tags: ["blender-biz", "create-with-clint", "physics-sims"]
  
 toc: true
 ---
@@ -18,7 +19,7 @@ toc: true
 | Biz             | Biz Biz                               |
 |:--------           | :---------                                |
 | Author          | Project Somedays                      |
-| Title           | Create with Clint Weekly Challenge 92 - Accelerate|
+| Title           | Create with Clint Weekly Challenge 192 - Accelerate|
 | 📅 Started      | 2025-04-12 12:00PM        |
 | 📅 Completed    | 2025-04-18 17:00PM       |
 | 🕒 Taken        | 9.5hrs                                  |

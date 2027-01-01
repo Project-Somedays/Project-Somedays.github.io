@@ -1,5 +1,6 @@
 ---
 title: "Crappy Photoshop Adventures: Genus Costicus"
+excerpt: "Pure botanical whimsy: turning Costa's legendary beard into a field guide of fictional flora."
 last_modified_at: 2025-04-27T16:20:02-05:00
 header:
   teaser: /assets/images/crappy-photoshop/2025-04-27-genus-costicas/teaser.png

@@ -1,5 +1,6 @@
 ---
-title: "Reverse-Engineering Challenges: Rotten Columns"
+title: "Chasing WebGL Performance in Three.js: Rotten Columns (Reverse Engineering)"
+excerpt: "Jumping from p5.js to Three.js to rebuild a rotten column tower without melting frame rates."
 last_modified_at: 2025-03-31T16:20:02-05:00
 header:
   teaser: /assets/images/coding/2025-04-01-rotten-columns/teaser.png

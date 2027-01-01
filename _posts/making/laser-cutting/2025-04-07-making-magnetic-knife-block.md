@@ -1,10 +1,11 @@
 ---
-title: "Magnetic Knifeblock"
+title: "Tracing, Offsetting & Laser-Cutting a Magnetic Knife Block"
+excerpt: "Calibrating knife silhouettes, offsetting laser paths by 2.5 mm, and discovering why colanders and epoxy don't mix."
 last_modified_at: 2025-04-07T16:20:02-05:00
 header:
   teaser: /assets/images/making/2025-04-07-knifeblock/teaser.png
   image: /assets/images/making/2025-04-07-knifeblock/banner.png
-tags: ["making", "woodworking", "laser-cutting"]
+tags: ["making", "woodworking", "laser-cutting", "cad"]
 toc: true
 ---
 

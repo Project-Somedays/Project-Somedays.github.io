@@ -71,6 +71,26 @@
           "type": "string"
         },
         {
+          "title": "Technical Focus",
+          "name": "focus",
+          "type": "string"
+        },
+        {
+          "title": "Context / Challenge",
+          "name": "challenge",
+          "type": "string"
+        },
+        {
+          "title": "Time Spent",
+          "name": "time_spent",
+          "type": "string"
+        },
+        {
+          "title": "Concept",
+          "name": "concept",
+          "type": "string"
+        },
+        {
           "title": "toc",
           "name": "toc",
           "type": "boolean"
@@ -79,16 +99,6 @@
           "title": "toc_sticky",
           "name": "toc_sticky",
           "type": "boolean"
-        },
-        {
-          "title": "keywords",
-          "name": "keywords",
-          "type": "choice",
-          "choices": [
-            "blender",
-            "threejs",
-            "shapekeys"
-          ]
         }
       ]
     }
@@ -97,14 +107,6 @@
   "frontMatter.content.publicFolder": "assets",
   "frontMatter.preview.host": "http://localhost:4000",
   "frontMatter.content.pageFolders": [
-    {
-      "title": "drafts",
-      "path": "[[workspace]]/_drafts"
-    },
-    {
-      "title": "posts",
-      "path": "[[workspace]]/_posts"
-    },
     {
       "title": "drafts",
       "path": "[[workspace]]/_drafts"

@@ -3,12 +3,11 @@ permalink: /rec-coding/
 title: "Reverse Engineering Challenges"
 toc: true
 toc_sticky: true
-layout: tag
+layout: archive
 show_excerpts: true
 entries_layout: grid
 classes: wide
 author_profile: false
-taxonomy: rec-coding
 sidebar:
     nav: "creative_coding_nav"
 ---
@@ -28,4 +27,12 @@ Think of it as learning a dance routine by watching a pro, then adding your own 
 ## My Reverse-Engineering Efforts
 <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=cRkukEB4LWg_puXL&amp;list=PLFQlXhwnTBUEUJxC1wLQbuWck9SRzk9y6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-# All Coding Reverse Engineering Projects
+## All Coding Reverse Engineering Projects
+
+<div class="entries-grid">
+  {% for post in site.tags['reverse-engineering'] %}
+    {% if post.tags contains 'creative-coding' %}
+      {% include archive-single.html type="grid" %}
+    {% endif %}
+  {% endfor %}
+</div>

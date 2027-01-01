@@ -1,0 +1,122 @@
+# Single source of truth for Project Somedays' Tool Belt / Skill Tree.
+# Edit branches, stages, or focus descriptions freely as your mental model evolves.
+
+blender:
+  title: "The Blender Tool Belt"
+  intro: "Understanding how the software thinks—one deliberate technical puzzle at a time—rather than rote-learning isolated magic tricks."
+  branches:
+    - name: "Form & Mesh"
+      summary: "How shapes get built, reshaped, and structured so everything downstream behaves."
+      skills:
+        - name: "Modelling"
+          tag: "modelling"
+          stage: "Building Fluency"
+          focus: "Hard-surface shapes, booleans, kitbashing, and modelling from reference."
+        - name: "Sculpting & Topology"
+          tag: "sculpting"
+          stage: "Exploring"
+          focus: "Sculpting workflows, masking, quad flow, and why good topology saves your sanity."
+
+    - name: "Motion & Rigging"
+      summary: "Making meshes move with purpose—from simple vertex poses to full rigs."
+      skills:
+        - name: "Rigging"
+          tag: "rigging"
+          stage: "Building Fluency"
+          focus: "Armatures, Rigify meta-rigs, weight painting, hard-surface parenting, constraints, and drivers."
+        - name: "Animation"
+          tag: "animation"
+          stage: "Building Fluency"
+          focus: "Keyframing, offset loops, camera markers, trig-driven motion, and the NLA editor."
+        - name: "Shape Keys"
+          tag: "shapekeys"
+          stage: "Building Fluency"
+          focus: "Lightweight vertex poses, morph targets, and expression blending (in Blender and beyond)."
+
+    - name: "Physics & Simulations"
+      summary: "Handing off movement to the solver—and debugging why everything exploded."
+      skills:
+        - name: "Physics Sims"
+          tag: "physics-sims"
+          stage: "Building Fluency"
+          focus: "Rigid bodies, substeps, cell fracture, cloth, fluid resolution, and baking sims to keyframes."
+
+    - name: "Look-Dev & Light"
+      summary: "Shaping how light, surfaces, and post-processing carry mood and story."
+      skills:
+        - name: "Shaders & Materials"
+          tag: "shaders"
+          stage: "Building Fluency"
+          focus: "Procedural nodes, subsurface scattering, alpha masks, emissive mixes, and NPR/painterly looks."
+        - name: "Lighting"
+          tag: "lighting"
+          stage: "Building Fluency"
+          focus: "Three-point setups, area lights, HDRIs, narrow-beam godrays, and atmospheric mood."
+        - name: "Compositor"
+          tag: "compositor"
+          stage: "Exploring"
+          focus: "Alpha-over workflows and fast in-Blender finishing passes."
+
+    - name: "Procedural & Code"
+      summary: "Thinking in systems, rules, and automation rather than manual clicks."
+      skills:
+        - name: "Geometry Nodes"
+          tag: "geometry-nodes"
+          stage: "Up Next"
+          focus: "Procedural geometry systems and surface-tracking setups."
+        - name: "Blender Python API"
+          tag: "blender-python"
+          stage: "Exploring"
+          focus: "Driving Blender scenes, grids, and wave interference directly with Python."
+
+creative_coding:
+  title: "Creative Coding Tool Belt"
+  intro: "Using code as a sketchbook to explore maths, physics, motion, and real-time 3D in the browser."
+  branches:
+    - name: "Web 3D & Interactive"
+      summary: "Bringing scenes, shaders, and Blender assets to life in real time."
+      skills:
+        - name: "Three.js"
+          tag: "threejs"
+          stage: "Building Fluency"
+          focus: "WebGL scenes, GLTF pipelines, InstancedMesh speedups, custom meshes, and vertex access."
+        - name: "Cannon.js"
+          tag: "cannonjs"
+          stage: "Exploring"
+          focus: "3D rigid-body physics engines running live inside Three.js sketches."
+
+    - name: "2D & Generative Systems"
+      summary: "Fast iteration, rules-based aesthetics, and bridging code with shaders."
+      skills:
+        - name: "p5.js"
+          tag: "p5js"
+          stage: "Building Fluency"
+          focus: "Generative algorithms, recursive partitioning, and rapid 2D visual sketches."
+        - name: "Shaders"
+          tag: "shaders"
+          stage: "Exploring"
+          focus: "Shared shader thinking across real-time web sketches and 3D rendering."
+        - name: "Vibe-Coding & Prototyping"
+          tag: "vibe-coding"
+          stage: "Exploring"
+          focus: "Fast-loop prototyping to chase curiosity before perfectionism stalls momentum."
+
+making:
+  title: "Making & Physical Prototyping"
+  intro: "Turning digital files into sawdust, magnets, and plastic things you can actually drop on your foot."
+  branches:
+    - name: "Digital Fabrication"
+      summary: "Moving from reference photos and parametric sketches to real-world builds."
+      skills:
+        - name: "CAD & Vector Prep"
+          tag: "cad"
+          stage: "Building Fluency"
+          focus: "Reference tracing, path offsets, and parametric design for physical tolerances."
+        - name: "Laser Cutting"
+          tag: "laser-cutting"
+          stage: "Exploring"
+          focus: "Profiles, magnet pockets, kerf, and shop-safe prototyping."
+        - name: "Woodworking"
+          tag: "woodworking"
+          stage: "Exploring"
+          focus: "Hands-on builds, finishing, and learning why epoxy stays tacky."

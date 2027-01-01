@@ -1,9 +1,22 @@
 ---
 permalink: /3dprinting/
-title: "3D Printing Projects and Files"
+title: "Making & 3D Printing"
+layout: archive
+classes: wide
+show_excerpts: true
 toc: true
 toc_sticky: true
 ---
+
+Turning digital sketches into sawdust, magnets, and plastic things that hold up in the real world.
+
+## Making Lab Notes
+
+<div class="entries-grid">
+  {% for post in site.tags['making'] %}
+    {% include archive-single.html type="grid" %}
+  {% endfor %}
+</div>
 
 ## My Rigs
 
@@ -25,8 +38,6 @@ toc_sticky: true
 
 <iframe src="https://www.printables.com/embed/1183973" width="640" height="640" scrolling="no" frameborder="0"></iframe>
 
-
 ### Rubber Band Gun Remix
 
 <iframe src="https://www.printables.com/embed/1502470" width="400" height="445" scrolling="no" frameborder="0"></iframe>
-

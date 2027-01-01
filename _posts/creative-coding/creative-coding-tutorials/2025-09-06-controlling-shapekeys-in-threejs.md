@@ -7,17 +7,14 @@ header:
 tags:
   - tutorial
   - blender-biz
-  - threejs
   - creative-coding
+  - threejs
+  - shapekeys
 toc: true
 toc_sticky: true
 preview: "/images/coding/2025-08-27-pariah/teaser.png"
 description: "A tutorial on how to control shapekeys in three.js + some troubleshooting"
-excerpt: "How-To's and Pitfalls: Have Fun!"
-keywords:
-  - blender
-  - threejs
-  - shapekeys
+excerpt: "Exporting Blender shape keys to GLB and blending them smoothly in Three.js with morphTargetInfluences and dot products."
 ---
 
 # Controlling Blender Shapekeys with Threejs: Pariah
@@ -26,7 +23,7 @@ keywords:
 
 <iframe src="https://openprocessing.org/sketch/2708831/embed/?plusEmbedHash=c1e36644&userID=410675&plusEmbedTitle=true&show=sketch" width="600" height="400"></iframe>
 
-Did you know you can control shapekeys from Blender in Threejs? In this tutorial, I'll walk you through Blender so much more user-friendly when it comes to vertex This one seemed to strike a chord with people - it got 5x my usual (small) viewership on YouTube. The creative coding
+Did you know you can control shape keys from Blender directly in Three.js? Because sculpting expressions in Blender is far more intuitive than wrangling vertices by hand in code, this pipeline turned out to be a huge unlock—and the video version got 5x my usual (small) viewership on YouTube.
 
 ### 🏗️The Building Blocks🏗️
 
@@ -43,7 +40,7 @@ Before we dive in, let's get our environment set up.
 This is NOT a beginner tutorial in Three.js or Blender. I'm assuming:
 
 - Basic familiarity with the Blender interface
-- Familiarity with the threejs set up and structure (see [other helpful links](other-helpful-links) below)
+- Familiarity with the threejs set up and structure (see [other helpful links](#other-helpful-links) below)
 - You already know how to use lil-gui for a basic ui interface
 
 ## 💪The Core Technique💪
@@ -92,11 +89,11 @@ Shapekeys are like poses for vertices in your mesh relative to some base positio
 So, in Blender, you set up the Basis and then add as many shapekeys as you like for, in my case, the whole face.
 These are controlled by a value between 0 and 1 where 0 is the basis and 1 is the fully realised mesh.
 
-- Gif showing shapekeys being controlled
+<!-- TODO: add gif showing shapekeys being controlled -->
 
 This is WAY simpler and lightweight than facial riggings
 
-- Blender rigify image
+<!-- TODO: add Blender rigify comparison image -->
 
 #### Transitioning from one shapekey to another without passing through the basis
 
@@ -126,7 +123,7 @@ To keep my sketch super light-weight, I deleted all the faces I knew I wouldn't 
 
 Make sure you have y axis as up and include only the mesh we're after in your export. 
 
-- Blender picture
+<!-- TODO: add Blender GLB export settings screenshot -->
 
 ### Step 3: Import into your Three.js scene
 
