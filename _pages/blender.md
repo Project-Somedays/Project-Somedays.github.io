@@ -16,7 +16,7 @@ The goal isn't to churn out glossy portfolio pieces; it's to pick one small area
 
 ## Blender Tool Belt
 
-{% include skill-tree.html tree=site.data.skills.blender %}
+{% include skill-tree.html tree_key="blender" %}
 
 ## The Experiment Reel (YouTube Playlist)
 

@@ -18,19 +18,19 @@ As this skill tree grows, it's also the map behind the virtual tool-belt breakdo
 
 ## {{ site.data.skills.blender.title }}
 
-{% include skill-tree.html tree=site.data.skills.blender %}
+{% include skill-tree.html tree_key="blender" %}
 
 ---
 
 ## {{ site.data.skills.creative_coding.title }}
 
-{% include skill-tree.html tree=site.data.skills.creative_coding %}
+{% include skill-tree.html tree_key="creative_coding" %}
 
 ---
 
 ## {{ site.data.skills.making.title }}
 
-{% include skill-tree.html tree=site.data.skills.making %}
+{% include skill-tree.html tree_key="making" %}
 
 ---
 

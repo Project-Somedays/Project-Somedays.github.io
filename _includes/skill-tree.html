@@ -1,4 +1,5 @@
-{% assign tree = include.tree %}
+{% assign tree = site.data.skills[include.tree_key] %}
+{% if tree %}
 {% if tree.intro %}
 <p>{{ tree.intro }}</p>
 {% endif %}
@@ -10,12 +11,12 @@
 {% endif %}
 
 {% for skill in branch.skills %}
-{% assign skill_posts = site.tags[skill.tag] | sort: "date" | reverse %}
+{% assign skill_posts = site.tags[skill.tag] %}
 <div class="notice--primary">
   <strong><a href="{{ '/tags/' | relative_url }}#{{ skill.tag | slugify }}">{{ skill.name }}</a></strong>
   {% if skill.stage %} <em>({{ skill.stage }})</em>{% endif %}
   &mdash; {{ skill.focus }}
-  {% if skill_posts.size > 0 %}
+  {% if skill_posts and skill_posts.size > 0 %}
     <ul>
       {% for post in skill_posts %}
         <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <small>({{ post.date | date: "%Y-%m-%d" }})</small></li>
@@ -27,3 +28,4 @@
 </div>
 {% endfor %}
 {% endfor %}
+{% endif %}
